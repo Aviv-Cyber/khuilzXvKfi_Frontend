@@ -1,6 +1,6 @@
-# {{APP_NAME}}
+# khuilzXvKfi
 
-- **Application Name:** {{APP_NAME}}
-- **Frontend Repository:** `{{FRONTEND_REPO}}`
-- **Live Pages URL:** [{{LIVE_URL}}]({{LIVE_URL}})
+- **Application Name:** khuilzXvKfi
+- **Frontend Repository:** `khuilzXvKfi_Frontend`
+- **Live Pages URL:** [https://aviv-cyber.github.io/khuilzXvKfi_Frontend/](https://aviv-cyber.github.io/khuilzXvKfi_Frontend/)
 - **Architecture:** VaultDB (AES-GCM Encrypted Endpoint + Cloudflare Worker Proxy)
